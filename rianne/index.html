@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Quiz Cyberpesten &amp; Online criminaliteit</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="icon" href="../assets/favicon.jpg" type="image/jpeg">
+        <script src="js/script.js" defer></script>
+    </head>
+
+    <body>
+        <div class="container">
+
+            <div id="loading-container" style="display: none; text-align: center;">
+                <div class="spinner"></div>
+                <p>Even geduld...</p>
+            </div>
+            
+            <div class="header">
+                <div class="nav">
+                    <a href="../">Home</a>
+                    <span>||</span>
+                    <a href="../menno/">Quiz: Online veiligheid</a>
+                    <a href="." id="active">Quiz: Cyberpesten</a>
+                    <a href="../yara/">Quiz: Social media terminologie</a>
+                </div>
+            </div>
+            <div class="menu" id="menu" style="display: none;"></div>
+
+            <div class="content">
+                <div class="cyber">
+                    <h1>Welkom bij de quiz Cyberpesten &amp; Criminaliteit!</h1>
+                    <p>
+                        Voordat je begint, willen we je even een kort overzicht geven van wat cyberpesten is en waarom
+                        het zo belangrijk is om bewust te zijn van dit probleem.
+                    </p>
+                    <p>
+                        Cyberpesten is helaas een veelvoorkomend probleem op het internet. Het kan plaatsvinden op
+                        sociale media platforms zoals Facebook, Instagram, maar ook in online games zoals Fortnite. Het
+                        komt vaak voor dat mensen zich achter een scherm verschuilen en andere mensen kwetsen door
+                        middel van <strong>bedreigingen, beledigingen</strong>, of zelfs het delen van persoonlijke
+                        informatie zonder toestemming. Dit wordt ook wel <strong>doxxing</strong> genoemd. Het is
+                        essentieel dat we weten hoe we hiermee om moeten gaan en het kunnen herkennen als we het zien
+                        gebeuren.
+                    </p>
+                    <p>
+                        Wist je dat er verschillende gevolgen kunnen zijn voor slachtoffers van cyberpesten? Het kan
+                        leiden tot ernstige mentale gezondheidsproblemen, zoals <strong>angst</strong> en
+                        <strong>depressie</strong>. Maar het is belangrijk om te weten dat er dingen zijn die je kunt
+                        doen als je merkt dat iemand gepest wordt, zoals het melden van het gedrag aan een volwassene of
+                        het blokkeren van de pester op het platform.
+                    </p>
+                    <p>
+                        Als je goed oplet, kun je deze en andere belangrijke informatie toepassen in de quiz. De vragen
+                        gaan onder andere over de effecten van cyberpesten, de manieren waarop het zich uit, en wat je
+                        kunt doen als je het zelf of bij anderen meemaakt.
+                    </p>
+                    <p>
+                        Laat je niet afleiden door de moeilijke vragen — denk goed na over de gevolgen en hoe je je kunt
+                        beschermen tegen dingen zoals <strong>catfishing</strong>. Ben je klaar om te beginnen? Klik op
+                        de onderstaande knop om de quiz te starten en ontdek hoeveel je weet over het veilig blijven
+                        online!
+                    </p>
+                    <div id="login-container">
+                        <h2>Voer je naam in om te beginnen</h2>
+                        <input type="text" id="username" placeholder="Voer je naam in" required>
+                        <button onclick="startQuiz()">Start Quiz</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content2" style="display: none;">
+                <div class="image" style="background-image: url('images/cyber1.png');"></div>
+                <div class="quiz">
+                    <h1>Vraag 1</h1>
+                    <h2></h2>
+                    <div id="answer-container"></div>
+                    <button id="volgende-btn" onclick="nextQuestion()">Volgende</button>
+                    <button id="vorige-btn" onclick="prevQuestion()">Vorige</button>
+                </div>
+            </div>
+
+            <!-- Toegevoegde resultatencontainer -->
+            <div id="result-container" style="display: none;"></div>
+        </div>
+    </body>
+</html>

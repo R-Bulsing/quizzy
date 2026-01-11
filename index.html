@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+        <title>Quizzy home || Menno, Rianne, Yara</title>
+
+        <link rel="stylesheet" href="./assets/css/styles.css">
+        <link rel="stylesheet" href="./assets/css/home.css">
+        <link rel="stylesheet" href="./assets/css/mobile.css">
+        <link rel="icon" href="./assets/favicon.jpg" type="image/jpeg">
+        <script src="./assets/js/information_panel.js"></script>
+        <script src="./assets/js/thumbnails_hover.js"></script>
+        <script src="./assets/js/dark_mode_toggle.js"></script>
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="." class="link">Home</a></li>
+                    <li><a href="./menno/" class="link">Quiz: online veiligheid</a></li>
+                    <li><a href="./rianne/" class="link">Quiz: Cyberpesten</a></li>
+                    <li><a href="./yara/" class="link">Quiz: Social media terminologie</a></li>
+                    <li><a href="#" class="link information_button">Meer informatie</a></li>
+                </ul>
+            </nav>
+            <div class="dark_div">
+                <div class="dark_mode_toggle"></div>
+            </div>
+        </header>        
+
+        <main class="quizzes">
+            <article class="quiz menno">
+                <div class="thumbnail_wrapper">
+                    <img id="img_ov" src="./assets/img/online_veiligheid.png" class="quiz_thumbnail"
+                        alt="Online veiligheid quiz thumbnail" onmouseenter="zoom_on('img_ov')"
+                        onmouseleave="zoom_out('img_ov')">
+                </div>
+                <div class="quiz_info">
+                    <h2 class="quiz_title">Online veiligheid</h2>
+                    <p>
+                        De quiz over online veiligheid, waar je leert hoe je veilig online kan zijn. <br>Gemaakt door:
+                        Menno.
+                    </p>
+                    <p><a href="./menno/">Naar de quiz</a></p>
+                </div>
+            </article>
+            <article class="quiz rianne">
+                <div class="thumbnail_wrapper">
+                    <img id="img_cc" src="./assets/img/cybercriminaliteit.png" class="quiz_thumbnail"
+                        alt="Cybercriminaliteit quiz thumbnail" onmouseenter="zoom_on('img_cc')"
+                        onmouseleave="zoom_out('img_cc')">
+                </div>
+                <div class="quiz_info">
+                    <h2 class="quiz_title">Cyberpesten</h2>
+                    <p>
+                        De quiz over cyberpesten, waar je leert wat het is, hoe je het kan voorkomen en er mee om kan
+                        gaan. <br>Gemaakt door: Rianne.
+                    </p>
+                    <p><a href="./rianne/">Naar de quiz</a></p>
+                </div>
+            </article>
+            <article class="quiz yara">
+                <div class="thumbnail_wrapper">
+                    <img id="img_sm" src="./assets/img/social_media_terminology.png"
+                        class="quiz_thumbnail thumbnail_yara" alt="Sociale media terminologie quiz thumbnail"
+                        onmouseenter="zoom_on('img_sm')" onmouseleave="zoom_out('img_sm')">
+                </div>
+                <div class="quiz_info">
+                    <h2 class="quiz_title">Social media terminologie</h2>
+                    <p>
+                        De quiz over social media terminologie, waar je leert wat de betekenis is van verschillende
+                        termen die je op social media tegenkomt. <br>Gemaakt door: Yara.
+                    </p>
+                    <p><a href="./yara/">Naar de quiz</a></p>
+                </div>
+            </article>
+        </main>
+
+        <div class="information">
+            <h2>Welkom bij Quizzy!</h2>
+            <p>
+                Quizzy is een quiz website gemaakt door Menno, Rianne en Yara. Op deze website kun je drie verschillende
+                quizzes spelen die gemaakt zijn door ons. De quiz van Menno gaat over Online veiligheid, de quiz van
+                Rianne gaat over Cyberpesten en de quiz van Yara gaat over Social media terminologie.
+            </p>
+            <p>
+                De doelgroep voor deze website is studenten van het MBO, HBO en de middelbare school (ongeveer 16 tot 25
+                jaar). De quizzes zijn gemaakt om de kennis van de studenten te testen en te verbeteren. Ook zijn er
+                voordat je de quiz start een aantal tips te vinden die je kunnen helpen bij het maken van de quiz. En
+                website met veel informatie over de thema's. Klik op de links hierboven om naar de quiz van jouw keuze
+                te gaan. Veel plezier met spelen!
+            </p>
+        </div>
+    </body>
+</html>
